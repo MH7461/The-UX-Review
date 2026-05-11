@@ -1,0 +1,839 @@
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+}
+body {
+  margin: auto;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+  font-family: Arial, Helvetica, sans-serif;
+  height: 4500px;
+}
+a {
+  display: inline-block;
+  text-decoration: none;
+}
+span {
+  display: inline-block;
+}
+img {
+  max-width: 100%;
+}
+.hero {
+  background-color: rgba(255, 255, 0, 0.468);
+  width: 100%;
+  height: 150vh;
+  position: relative;
+  border: 3px solid black;
+}
+.background {
+  background-color: black;
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  opacity: 10%;
+  top: 5%;
+  left: 5%;
+  transform: rotate(290deg);
+}
+.background-2 {
+  background-color: rgb(193, 91, 91);
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  opacity: 10%;
+  top: 20%;
+  right: 10%;
+  transform: rotate(320deg);
+}
+.trending {
+  background-color: black;
+  width: 10%;
+  height: 5%;
+  position: absolute;
+  top: 19%;
+  left: 12%;
+  transform: rotate(175deg);
+  box-shadow: -4px -4px black;
+}
+.navbar {
+  background-color: aliceblue;
+  width: 80%;
+  height: 10%;
+  border: 2px solid black;
+  border-radius: 25px;
+  padding: 20px;
+  position: fixed;
+  left: 9%;
+  top: 2%;
+  display: flex;
+  justify-content: space-evenly;
+  z-index: 3000;
+}
+.logo {
+  width: 20%;
+  height: 100%;
+  position: absolute;
+  right: 80%;
+  bottom: 5%;
+  left: 2%;
+}
+.logo h2 {
+  font-family: EXO sans-serif;
+  font-size: 30px;
+  font-weight: 800;
+}
+.menu-items {
+  width: 65%;
+  height: 100%;
+  position: absolute;
+  bottom: 1%;
+}
+.menu-items ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+}
+.menu-items ul li {
+  margin: 0;
+  padding: 20px;
+}
+.menu-items ul li a {
+  color: black;
+  font-family: EXO sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+}
+.menu-items ul li a:hover {
+  color: tomato;
+}
+.button {
+  background-color: rgba(255, 162, 0, 0.564);
+  width: 13%;
+  height: 10%;
+  position: absolute;
+  left: 85%;
+  bottom: 10%;
+  border: 3px solid black;
+  border-radius: 25px;
+  padding: 20px;
+  transition: all 0.2s;
+}
+.button:hover {
+  transform: translate(10px);
+}
+.container {
+  width: 100%;
+  height: 80%;
+  position: absolute;
+  top: 25%;
+  border-top: 0;
+  display: flex;
+  justify-content: space-between;
+}
+.text-content {
+  width: 50%;
+  height: 100%;
+}
+.text {
+  width: 70%;
+  height: 10%;
+  position: relative;
+  left: 20%;
+}
+.text-content .text h1 {
+  text-shadow: 4px 4px black;
+  font-family: sans-serif;
+  font-size: 60px;
+  font-weight: bold;
+}
+.image {
+  width: 40%;
+  height: 70%;
+}
+.text-2 {
+  background-color: aliceblue;
+  width: 50%;
+  height: 12%;
+  text-align: center;
+  border: 2px solid black;
+  position: relative;
+  top: 10%;
+  left: 20%;
+}
+.buttons {
+  width: 80%;
+  height: 6%;
+  position: relative;
+  top: 20%;
+  left: 10%;
+  display: flex;
+  justify-content: space-evenly;
+}
+.button-1 {
+  width: 40%;
+  height: 100%;
+  border: 2px solid black;
+  text-align: center;
+  transition: all 0.3s;
+  box-shadow: 5px 5px 0 1px black;
+  display: flex;
+  justify-content: baseline;
+}
+.button-1 i {
+  position: relative;
+  top: 20%;
+}
+.button-1 span {
+  font-family: EXO sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  position: relative;
+  left: 10%;
+  top: 5%;
+}
+.button-1:hover {
+  transform: translate(8px);
+  box-shadow: -1px -1px 0 0 black;
+}
+.feature {
+  width: 20%;
+  height: 10%;
+  text-align: center;
+  background-color: crimson;
+  border: 2px solid black;
+  box-shadow: 3px 3px black;
+  position: relative;
+  left: 65%;
+  top: 8%;
+  z-index: 1000;
+  transform: rotate(10deg);
+}
+.feature span {
+  color: aliceblue;
+}
+.image img {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  right: 20%;
+  transform: rotate(5deg);
+  box-shadow: 7px 7px black;
+  border: 3px solid black;
+  transition: all 0.5s;
+}
+.image img:hover {
+  transform: rotate(5deg) translate(-5px);
+}
+a:hover::selection {
+  background-color: rgb(224, 207, 49);
+}
+span:hover::selection {
+  background-color: rgb(224, 207, 49);
+}
+h1:hover::selection {
+  background-color: rgb(224, 207, 49);
+}
+h2:hover::selection {
+  background-color: rgb(224, 207, 49);
+}
+h3:hover::selection {
+  background-color: rgb(224, 207, 49);
+}
+h4:hover::selection {
+  background-color: rgb(224, 207, 49);
+}
+#LATEST-ARTICLES {
+  width: 100%;
+  height: 120vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.left-article {
+  width: 50%;
+  height: 100%;
+  overflow-y: auto;
+}
+.right-article {
+  width: 45%;
+  height: 90%;
+  position: sticky;
+  top: 8px;
+}
+.title-article {
+  width: 100%;
+  height: 15%;
+  display: flex;
+  justify-content: space-between;
+}
+.subtitle-article-1 {
+  width: 50%;
+  height: 70%;
+  position: relative;
+  left: 10%;
+}
+.subtitle-article-2 {
+  width: 30%;
+  height: 30%;
+  background-color: black;
+  text-align: center;
+  border: 2px solid black;
+  box-shadow: 3px 3px black;
+  transform: rotate(1deg);
+  position: relative;
+  top: 5%;
+}
+.services {
+  width: 100%;
+  height: 70%;
+}
+.service-card {
+  width: 90%;
+  height: 35%;
+  margin: 10px;
+  border: 2px solid black;
+  display: flex;
+  justify-content: space-evenly;
+  box-shadow: 4px 4px black;
+  transition: all 0.3s;
+}
+.service-card:hover {
+  transform: translate(-3px);
+  box-shadow: 5px 5px black;
+}
+.service-image {
+  width: 20%;
+  height: 70%;
+}
+.paragraph {
+  width: 60%;
+  height: 100%;
+}
+.paragraph h3:hover {
+  color: crimson;
+}
+.paragraph-2 h3:hover {
+  color: dodgerblue;
+}
+.paragraph-3 h3:hover {
+  color: blueviolet;
+}
+.paragraph-2 {
+  width: 60%;
+  height: 100%;
+}
+.paragraph-3 {
+  width: 60%;
+  height: 100%;
+}
+.new {
+  width: 30%;
+  height: 20;
+  border: 2px solid black;
+  text-align: center;
+  position: relative;
+  left: 70%;
+  top: 5%;
+  transform: rotate(5deg);
+}
+.Tech {
+  width: 15%;
+  height: 15%;
+  text-align: center;
+  border: 2px solid black;
+  box-shadow: 2px 2px black;
+}
+.paragrapgh-icon {
+  width: 100%;
+  height: 20%;
+  display: flex;
+  justify-content: space-evenly;
+}
+.Ag {
+  width: 25%;
+  height: 60%;
+}
+.hot {
+  width: 20%;
+  height: 20%;
+  background-color: dodgerblue;
+  border: 2px solid black;
+  text-align: center;
+  position: relative;
+  left: 85%;
+  transform: rotate(-6deg);
+  top: 10%;
+}
+.load {
+  width: 40%;
+  height: 8%;
+  background-color: black;
+  text-align: center;
+  box-shadow: 4px 4px black;
+  position: relative;
+  left: 30%;
+  transition: all 0.2s;
+  bottom: 2%;
+}
+.load:hover {
+  transform: translate(8px);
+  box-shadow: -1px -1px 0 0 black;
+}
+.paragrapgh-icon i {
+  position: relative;
+  top: 8%;
+}
+.new-trends {
+  width: 60%;
+  height: 40%;
+  border: 2px solid black;
+  box-shadow: 5px 5px black;
+  margin: 1%;
+}
+.trend-point {
+  width: 80%;
+  height: 20%;
+  margin: 4%;
+  display: flex;
+  justify-content: space-evenly;
+}
+.no {
+  width: 30%;
+  height: 100%;
+  text-align: center;
+}
+.para {
+  width: 70%;
+  height: 100%;
+  text-align: center;
+}
+.para-1 {
+  width: 100%;
+  height: 50%;
+  display: flex;
+  justify-content: space-evenly;
+}
+.para-2 {
+  width: 50%;
+  height: 100%;
+}
+.para-1 span:hover {
+  color: crimson;
+}
+.para-1-2 span:hover {
+  color: rgb(20, 137, 220);
+}
+.para-1-3 span:hover {
+  color: rgb(163, 20, 220);
+}
+.categories {
+  width: 60%;
+  height: 35%;
+  border: 2px solid black;
+  box-shadow: 5px 5px black;
+  margin-top: 5%;
+}
+.category {
+  width: 80%;
+  height: 10%;
+  background-color: rgb(219, 243, 113);
+  margin: 2%;
+  border: 2px solid black;
+  transition: all 0.2s;
+}
+.category:hover {
+  transform: translate(-3px);
+  box-shadow: 5px 5px black;
+  background-color: rgb(230, 214, 95);
+}
+.category-2 {
+  width: 80%;
+  height: 10%;
+  background-color: rgb(112, 224, 181);
+  margin: 2%;
+  border: 2px solid black;
+  transition: all 0.2s;
+}
+.category-2:hover {
+  transform: translate(-3px);
+  box-shadow: 5px 5px black;
+  background-color: rgb(95, 230, 120);
+}
+.category-3 {
+  width: 80%;
+  height: 10%;
+  background-color: rgb(214, 114, 193);
+  margin: 2%;
+  border: 2px solid black;
+  transition: all 0.2s;
+}
+.category-3:hover {
+  transform: translate(-3px);
+  box-shadow: 5px 5px black;
+  background-color: rgb(230, 95, 217);
+}
+.category-4 {
+  width: 80%;
+  height: 10%;
+  background-color: rgb(104, 136, 191);
+  margin: 2%;
+  border: 2px solid black;
+  transition: all 0.2s;
+}
+.category-4:hover {
+  transform: translate(-3px);
+  box-shadow: 5px 5px black;
+  background-color: rgb(95, 142, 230);
+}
+.category-5 {
+  width: 80%;
+  height: 10%;
+  background-color: rgb(210, 132, 240);
+  margin: 2%;
+  border: 2px solid black;
+  transition: all 0.2s;
+}
+.category-5:hover {
+  transform: translate(-3px);
+  box-shadow: 5px 5px black;
+  background-color: rgb(168, 78, 232);
+}
+#authors {
+  background-color: rgb(246, 178, 6);
+  width: 100%;
+  height: 20%;
+  border: 5px solid black;
+  border-left: 0;
+  border-right: 0;
+}
+.authors-title {
+  width: 100%;
+  height: 20%;
+  text-align: center;
+  position: relative;
+}
+.line-black {
+  width: 10%;
+  height: 3%;
+  background-color: black;
+  position: absolute;
+  left: 45%;
+}
+.authors-body {
+  width: 100%;
+  height: 60%;
+  text-align: center;
+  display: flex;
+  justify-content: space-evenly;
+}
+.authors-card {
+  width: 30%;
+  height: 100%;
+  text-align: center;
+  border: 3px solid black;
+  box-shadow: 4px 4px black;
+  transition: all 0.2s;
+}
+.authors-card:hover {
+  transform: translate(-3px);
+  box-shadow: 5px 5px black;
+}
+.sticker {
+  width: 15%;
+  height: 5%;
+  position: relative;
+  left: 80%;
+  border: 3px solid black;
+  position: relative;
+  top: 3%;
+}
+.sticker span {
+  color: aliceblue;
+}
+.authors-image {
+  width: 30%;
+  height: 22%;
+  position: relative;
+  left: 40%;
+  border: 3px solid black;
+}
+.authors-name-1 {
+  width: 100%;
+  height: 20%;
+}
+.authors-name-1 h2:hover {
+  color: crimson;
+}
+.authors-name-2 h2:hover {
+  color: dodgerblue;
+}
+.authors-name-3 h2:hover {
+  color: blueviolet;
+}
+.authors-name-2 {
+  width: 100%;
+  height: 20%;
+}
+.authors-name-3 {
+  width: 100%;
+  height: 20%;
+}
+.description {
+  width: 100%;
+  height: 30%;
+}
+.social-media {
+  width: 100%;
+  height: 20%;
+  display: flex;
+  justify-content: space-evenly;
+}
+.social-icon-1 {
+  width: 10%;
+  height: 30%;
+  background-color: black;
+  border: 2px solid black;
+  transition: 0.2s;
+}
+.social-icon-2 {
+  width: 10%;
+  height: 30%;
+  background-color: black;
+  border: 2px solid black;
+  transition: 0.2s;
+}
+.social-icon-3 {
+  width: 10%;
+  height: 30%;
+  background-color: black;
+  border: 2px solid black;
+  transition: 0.2s;
+}
+.social-icon-1:hover {
+  transform: translate(-5px);
+  box-shadow: 5px 5px black;
+  background-color: rgb(100, 203, 237);
+}
+.social-icon-2:hover {
+  transform: translate(-5px);
+  box-shadow: 5px 5px black;
+  background-color: rgb(37, 52, 212);
+}
+.social-icon-3:hover {
+  transform: translate(-5px);
+  box-shadow: 5px 5px black;
+  background-color: rgb(237, 100, 210);
+}
+.background-3 {
+  background-color: rgb(193, 91, 91);
+  position: relative;
+  width: 150px;
+  height: 150px;
+  opacity: 10%;
+  transform: rotate(340deg);
+  bottom: 5%;
+}
+.community {
+  width: 100%;
+  height: 20%;
+}
+.community-title {
+  width: 100%;
+  height: 20%;
+  text-align: center;
+}
+.community-container {
+  width: 100%;
+  height: 80%;
+  display: flex;
+  justify-content: space-evenly;
+}
+.community-benefits {
+  width: 40%;
+  height: 100%;
+}
+.community-members {
+  width: 40%;
+  height: 100%;
+  border: 3px solid black;
+  box-shadow: 8px 8px black;
+}
+.benefits-title {
+  width: 80%;
+  height: 10%;
+}
+.comm-paragraph {
+  width: 100%;
+  height: 20%;
+  border: 2px solid black;
+  box-shadow: 2px 2px black;
+  margin-top: 2%;
+}
+.comm-pros {
+  width: 100%;
+  height: 30%;
+  margin-top: 2%;
+}
+.pro {
+  width: 100%;
+  height: 20%;
+  margin-top: 4%;
+  display: flex;
+  justify-content: space-between;
+}
+.pro span {
+  position: relative;
+  right: 10%;
+}
+.benefit-icon {
+  width: 10%;
+  height: 100%;
+  border: 2px solid black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.benefit-icon i {
+  color: aliceblue;
+}
+.member-comment {
+  width: 80%;
+  height: 25%;
+  margin-top: 2%;
+  border: 3px solid black;
+  position: relative;
+  left: 10%;
+}
+.prof-info {
+  width: 100%;
+  height: 50%;
+  display: flex;
+  justify-content: flex-start;
+}
+.prof-pic {
+  width: 15%;
+  height: 100%;
+  position: relative;
+  left: 2%;
+}
+.prof-name {
+  width: 45%;
+  height: 100%;
+  position: relative;
+  left: 2%;
+}
+.prof-pic img {
+  border: 2px solid black;
+  position: absolute;
+  top: 30%;
+}
+.prof-name h3 {
+  position: relative;
+  top: 20%;
+  font-weight: bold;
+}
+.footer {
+  width: 100%;
+  height: 10%;
+  background-color: black;
+}
+footer {
+  width: 100%;
+  height: 8%;
+  background-color: black;
+  position: relative;
+  top: 15%;
+}
+.footer-header {
+  width: 100%;
+  height: 70%;
+  display: flex;
+  justify-content: space-evenly;
+}
+.ux-review {
+  width: 30%;
+  height: 80%;
+  text-align: center;
+}
+.ux-category {
+  width: 20%;
+  height: 100%;
+}
+.ux-category h1 {
+  color: aliceblue;
+}
+.ux-category a {
+  color: aliceblue;
+}
+.ux-category a:hover {
+  color: rgb(224, 207, 49);
+}
+.newsletter {
+  width: 30%;
+  height: 100%;
+}
+.img {
+  width: 100%;
+  height: 50%;
+  display: flex;
+  justify-content: center;
+}
+.ico {
+  width: 5%;
+  height: 30%;
+  background-color: aliceblue;
+}
+input {
+  width: 100%;
+  height: 20%;
+  background-color: #333;
+  border: 3px solid snow;
+  color: lightslategray;
+}
+input:hover {
+  border-color: rgb(246, 178, 6);
+}
+button {
+  width: 100%;
+  height: 20%;
+  background-color: rgb(230, 241, 14);
+  transition: all 0.2s;
+}
+button:hover {
+  background-color: rgb(221, 165, 23);
+  transform: translate(3px);
+}
+.white-line {
+  width: 80%;
+  height: 0.5%;
+  background-color: aliceblue;
+  position: absolute;
+  left: 10%;
+}
+.footer-foot {
+  width: 100%;
+  height: 20%;
+  position: relative;
+  top: 2%;
+  display: flex;
+  justify-content: space-between;
+}
+.license {
+  width: 50%;
+  height: 100%;
+}
+.policy {
+  width: 50%;
+  height: 100%;
+  display: flex;
+  justify-content: space-evenly;
+}
+.policy a {
+  color: aliceblue;
+}
+.policy a:hover {
+  color: rgb(224, 207, 49);
+}

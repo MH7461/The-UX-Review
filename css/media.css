@@ -1,0 +1,45 @@
+@media screen and (min-width: 640px) {
+  .container {
+    flex-direction: row;
+  }
+  .left-article,
+  .right-article {
+    width: 100%;
+  }
+  .authors-body {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  .authors-card {
+    width: 48%;
+    margin: 1%;
+  }
+}
+@media screen and (min-width: 768px) {
+  .left-article {
+    width: 65%;
+  }
+  .right-article {
+    width: 33%;
+  }
+  .authors-card {
+    width: 30%;
+  }
+  .navbar .menu-items ul {
+    flex-direction: row;
+  }
+}
+@media screen and (min-width: 1024px) {
+  .container {
+    flex-direction: row;
+  }
+  .left-article {
+    width: 66%;
+  }
+  .right-article {
+    width: 33%;
+  }
+  .authors-card {
+    width: 30%;
+  }
+}
